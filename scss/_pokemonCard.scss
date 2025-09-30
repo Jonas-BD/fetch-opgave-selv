@@ -1,0 +1,30 @@
+@use 'variables' as *;
+@use 'components' as *;
+
+
+#pokemonDetails {
+  @extend .card;
+  text-align: center;
+  max-width: 300px;
+
+  h2 {
+    margin-top: 0;
+    color: $secondary-color;
+  }
+
+  img {
+    width: 150px;
+    height: 150px;
+    image-rendering: pixelated;
+    margin: 1rem 0;
+  }
+
+  p {
+    margin: 0.5rem 0;
+    font-size: 0.95rem;
+
+    strong {
+      color: $secondary-color;
+    }
+  }
+}

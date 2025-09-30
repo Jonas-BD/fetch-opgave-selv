@@ -1,0 +1,24 @@
+@use 'variables' as *;
+
+body {
+    margin: 0;
+    font-family: $font-family;
+    background-color: $background-gradient;
+    color: #333;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 2rem;
+}
+
+h1 {
+    color: $secondary-color;
+    margin-bottom: 1rem;
+    text-align: center;
+}
+
+.container {
+    display: grid;
+    grid-template-columns: 1fr 2fr;
+    gap: 10rem;
+}
