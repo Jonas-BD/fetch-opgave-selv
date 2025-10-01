@@ -18,7 +18,7 @@ export function filterPokemon(pokemonList, query) {
     );
 }
 
-// Hjælpefunktion til at kapitalisere første bogstav
+// Hjælpefunktion til at gøre det første bogstav stort
 function capitalize(str) {
     return str.charAt(0).toUpperCase() + str.slice(1);
 }
@@ -37,5 +37,7 @@ export function displayPokemonDetails(pokemon) {
         <p><strong>Height:</strong> ${pokemon.height}</p>
         <p><strong>Weight:</strong> ${pokemon.weight}</p>
         <p><strong>Types:</strong> ${pokemon.types.map(t => capitalize(t.type.name)).join(', ')}</p>
+        <p><strong>Abilities:</strong> ${pokemon.abilities.map(a => capitalize(a.ability.name)).join(', ')}</p>
+        <p><strong>Base Experience:</strong> ${pokemon.base_experience}</p>
     `;
 }

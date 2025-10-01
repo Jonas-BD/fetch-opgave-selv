@@ -1,4 +1,4 @@
-const APIURL = 'https://pokeapi.co/api/v2/pokemon';
+const APIURL = 'https://pokeapi.co/api/v2/pokemon/?limit=1025';
 const chosenPokemon = 'https://pokeapi.co/api/v2/pokemon/';
 
 // Henter alle Pokémon fra API'et
